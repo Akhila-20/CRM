@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Select User</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css">
+
+  <style>
+    body {
+      background-color: #f1f1f2;
+      font-family: 'Poppins', sans-serif;
+    }
+    .container { margin-top: 100px; }
+    .row { justify-content: center; }
+
+    .box1 {
+      background: #fff;
+      border-radius: 12px;
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: all .3s ease;
+      cursor: pointer;
+    }
+    .box1 img {
+      width: 90px;
+      height: 90px;
+      margin-bottom: 15px;
+      object-fit: contain;
+    }
+    .box1 .title {
+      font-size: 18px;
+      font-weight: 600;
+      color: #004cbf; /* same blue as login page */
+      text-transform: uppercase;
+      margin-top: 10px;
+    }
+    .box1:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+      background: linear-gradient(135deg, #004cbf, #007bff); /* blue gradient */
+      color: #fff;
+    }
+    .box1:hover .title {
+      color: #fff;
+    }
+
+    /* Disabled Admin */
+    .disabled-box {
+      pointer-events: none;
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="row mt-40">
+    <!-- Admin (Disabled) -->
+    <div class="col-md-4 col-sm-6 mb-4">
+      <div class="box1 disabled-box" title="Admin registration disabled">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Admin">
+        <h3 class="title">Admin</h3>
+      </div>
+    </div>
+
+    <!-- Service Coordinator -->
+    <div class="col-md-4 col-sm-6 mb-4">
+      <a href="regCoordinator" style="text-decoration: none;">
+        <div class="box1">
+          <img src="https://cdn-icons-png.flaticon.com/512/1995/1995574.png" alt="Coordinator">
+          <h3 class="title">Service Coordinator</h3>
+        </div>
+      </a>
+    </div>
+
+    <!-- Customer -->
+    <div class="col-md-4 col-sm-6 mb-4">
+      <a href="regCustomer" style="text-decoration: none;">
+        <div class="box1">
+          <img src="https://cdn-icons-png.flaticon.com/512/456/456212.png" alt="Customer">
+          <h3 class="title">Customer</h3>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
